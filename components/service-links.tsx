@@ -10,10 +10,7 @@ function mailto(subject: string, body: string) {
 const services = [
   {
     label: 'Book an appointment',
-    href: mailto(
-      'Appointment Request',
-      "Hi Timothea,\n\nI'd like to schedule an appointment.\n\nName:\nPhone:\nService needed:\nPreferred days/times:\n",
-    ),
+    href: '#book',
     primary: true,
   },
   {
@@ -63,8 +60,8 @@ export function ServiceLinks() {
         ))}
       </ul>
       <p className="text-sm leading-relaxed text-secondary-foreground/75">
-        Each link opens a pre-filled email so you can send your request in one
-        step.
+        Pick a time on the calendar below, or use the other links to send a
+        pre-filled email.
       </p>
     </section>
   )
